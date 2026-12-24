@@ -36,6 +36,7 @@ evaluations.
 | `Related papers scored - LLM benchmark review.pdf` | Older PDF export of the pool (11 Dec 2026, 132 papers). The spreadsheet is the current version. |
 | [`papers/`](papers) | Local copies of the papers and web sources, plus the download logs (see below). |
 | [`_backup/`](_backup) | Earlier versions of the manuscript (before the RQ0 edits; before the 15-page cut) and of the spreadsheet. |
+| [`what_to_do_next.md`](what_to_do_next.md) | Plain-language guide: the idea and hypotheses, progress so far, next steps and project structure. Its figures and their script are in `docs/what_to_do_next/`. |
 
 ### `comparison/`: the data behind the paper
 
@@ -121,6 +122,9 @@ synthetic test the code recovers the effects built into the data. `synthetic_res
 *SYNTHETIC DATA – NOT RESULTS*.
 
 ## Open items
+
+For a plain-language explanation of the project, a progress report and the step-by-step plan, see
+[`what_to_do_next.md`](what_to_do_next.md).
 
 - **Fill the 20 `[TBD]` values** once coding is complete. The 15-page budget is full, so new text needs matching
   cuts. Re-run the notebook after each change: check E6 shows the page count.
