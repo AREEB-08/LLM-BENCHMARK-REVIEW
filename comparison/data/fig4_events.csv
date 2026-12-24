@@ -1,0 +1,12 @@
+﻿lane,date,label,case,source,local_file
+Knowledge,2024-06-26,"Open LLM Leaderboard v2 swaps in MMLU-Pro, GPQA",Open LLM Leaderboard,Fourrier et al. (2024),grey/G006_HuggingFace_2024_open-llm-leaderboard-v2-blog-content.html
+Mathematics,2024-05-01,GSM1k: up to 8% drop,GSM1k,Zhang et al. (2024),new/N006_Zhang_2024_A-careful-examination-of-large-language.pdf
+Mathematics,2024-12-20,o3 at 25.2% (OpenAI),FrontierMath,Besiroglu and Sevilla (2025),grey/G004_EpochAI_2025_openai-and-frontiermath.html
+Mathematics,2025-01-23,OpenAI funding disclosed,FrontierMath,Besiroglu and Sevilla (2025),grey/G004_EpochAI_2025_openai-and-frontiermath.html
+Mathematics,2025-04-18,Epoch run: about 10%,FrontierMath,Epoch AI (2025b),grey/G005_EpochAI_2025_frontiermath-o3-evaluation-methodology.html
+Coding,2026-02-23,OpenAI stops reporting Verified,SWE-bench Verified,OpenAI (2026b),grey/R014_OpenAI_2026_why-swe-bench-verified-no-longer.html
+Coding,2026-07-08,Pro advice retracted,SWE-bench Verified,OpenAI (2026a),grey/R078_OpenAI_2026_separating-signal-from-noise.html
+Coding,2026-09-03,Epoch: Verified “Flawed”,SWE-bench Verified,Epoch AI (2026b),grey/R056_EpochAI_2026_swe-bench-verified-review.html
+Leaderboards,2025-03-13,Open LLM Leaderboard retired,Open LLM Leaderboard,Fourrier (2025),grey/G007_HuggingFace_2025_open-llm-leaderboard-retirement.html
+Leaderboards,2025-04-08,LMArena statement on Llama 4,Llama 4 on LMArena,LMArena (2025),grey/G003_LMArena_2025_llama4-statement-threadreader.html
+Leaderboards,2025-07-25,Papers with Code redirected,,Papers with Code (2025),grey/G008_HuggingFace_2025_trending-papers-pwc-successor.html

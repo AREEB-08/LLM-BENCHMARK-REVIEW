@@ -1,0 +1,50 @@
+﻿id,section,claim,source,local_file,method,source_tokens,paper_tokens
+C01,Introduction; Table VI,231 benchmarks in 139 releases from 11 builders; 63.2% single builder; 38.5% one release,Baack et al. (2026),pool/R001_Baack_2026_Unsteady-metrics-and-benchmarking-cultures.pdf,text,231;139;63.2;38.5,231;139;63.2%;38.5%
+C02,Introduction; Table VI,Nearly half of 60 benchmarks saturated: 29 of 60 high or very high,Akhtar et al. (2026),pool/R003_Akhtar_2026_When-AI-benchmarks-plateau.pdf,text,nearly half;29 exhibit high or very high saturation,Nearly half;29 of 60
+C03,Introduction,445 benchmarks; 16.0% report uncertainty; 53.4% construct-validity evidence,Bean et al. (2025),pool/R002_Bean_2025_Measuring-what-matters-Construct-validity.pdf,text,445;16.0;53.4,445;16.0%;53.4%
+C04,Introduction; Table VI,Industry 43.9% vs academia 39.0%; 49.3% for 2025 benchmarks; 36 self-built,Baack et al. (2026),pool/R001_Baack_2026_Unsteady-metrics-and-benchmarking-cultures.pdf,text,43.9;39.0;49.3;A total of 36 benchmarks,43.9%;39.0%;49.3%;36
+C05,Introduction; Table VI,Top three countries 83% of outputs; Gini 0.89,Cebrian et al. (2025),pool/R010_Cebrian_2025_Emergent-evaluation-hubs-in-a-decentralizing.pdf,text,83%;0.89,83%;0.89
+C06,Introduction; Table VI,Localized 0.68 vs translated 0.47 agreement with local judgments,Wu et al. (2025),pool/R023_Wu_2025_The-bitter-lesson-learned-from-2000.pdf,text,0.68;0.47,0.68;0.47
+C07,Introduction,"MMLU-Pro adds harder, ten-option questions",Wang et al. (2024),new/N004_Wang_2024_MMLU-Pro-A-more-robust-and-challenging.pdf,text,ten options,ten-option
+C08,Introduction; Methodology; Table VI,"0.69% of model–benchmark pairs in >1 source; 46,559 records",Psychias et al. (2026),pool/R033_Psychias_2026_LLM-evaluation-discrepancies-and.pdf,text,"0.69;46,559","0.69%;46,559"
+C09,Related work; Table VI; Table VII,27 private variants tested by Meta before Llama 4,Singh et al. (2025),pool/R018_Singh_2025_The-leaderboard-illusion.pdf,text,27 private LLM variants tested by Meta,27
+C10,Related work; Table I,283 benchmarks,Ni et al. (2025),pool/R039_Ni_2025_A-survey-on-large-language-model.pdf,text,283,283
+C11,Related work,Survey of work from 2020 to September 2025,İbrahimoğlu et al. (2026),pool/R038_Ibrahimoglu_2026_Systematic-survey-of-LLM-evaluation.pdf,text,September 2025,September 2025
+C12,Related work,Meta-analysis of 312 benchmarks,Tiwari et al. (2026),,none,312,312
+C13,Related work; Table I,30 of 63 benchmarks scored; quadratic-weighted κ = 0.541,Gómez et al. (2026),pool/R007_Gomez_2026_Large-language-model-benchmarks-taxonomy.pdf,text,63;0.541,30 of 63;0.541
+C14,Related work,"46,114 articles screened; 29 experts; 47.8% contested definitions",Bean et al. (2025),pool/R002_Bean_2025_Measuring-what-matters-Construct-validity.pdf,text,"46,114;29 experts;47.8","46,114;29 experts;47.8%"
+C15,Related work; Table I,"BetterBench: 24 benchmarks, 46 best practices",Reuel et al. (2024),pool/R009_Reuel_2024_BetterBench-Assessing-AI-benchmarks-uncovering-issues.pdf,text,24;46 best practices,24 benchmarks;46 best practices
+C16,Related work; Table I,About 110 studies criticizing benchmarking,Eriksson et al. (2025),pool/R008_Eriksson_2025_Can-we-trust-AI-benchmarks.pdf,text,110,110
+C17,Related work; Table I,134 benchmark suites,Cebrian et al. (2025),pool/R010_Cebrian_2025_Emergent-evaluation-hubs-in-a-decentralizing.pdf,text,134,134
+C18,Related work,14 properties related to saturation,Akhtar et al. (2026),pool/R003_Akhtar_2026_When-AI-benchmarks-plateau.pdf,text,14 properties,14 design properties
+C19,Related work; Table I,"2,024 multilingual benchmarks from 148 countries; 370,000 arXiv papers",Wu et al. (2025),pool/R023_Wu_2025_The-bitter-lesson-learned-from-2000.pdf,text,"2,024;148;370,000","2,024;148;370,000"
+C20,Related work,44 questionable research practices,Leech et al. (2024),pool/R020_Leech_2024_Questionable-practices-in-machine-learning.pdf,text,44,44
+C21,Related work; Table I; Table VI,16 of 64 technical reports re-ran every compared model (arXiv v2),Türkoğlu (2026),pool/R016_Turkoglu_2026_The-novelty-exposed-Ablation-reproducibility.pdf,text,"Of the 64 reports, 16 rerun every model they compare against",16 of 64
+C22,Related work,"12 sources covering 1,954 benchmarks",Psychias et al. (2026),pool/R033_Psychias_2026_LLM-evaluation-discrepancies-and.pdf,text,"12 public sources;1,954 benchmarks","12 sources;1,954"
+C23,Related work,"101,843 results across 635 benchmarks",Ghosh et al. (2026),pool/R017_Ghosh_2026_Evaluation-Cards-An-interpretive-layer.pdf,text,"101,843;635","101,843;635"
+C24,Related work; Table VI,Outcome-validity flaws in 7 of 10; errors up to 100%,Zhu et al. (2025),pool/R005_Zhu_2025_Establishing-best-practices-for-building-rigorous.pdf,text,seven benchmarks with flaws in outcome validity;100% in relative terms,7 of 10;100%
+C25,Methodology,84% F1 for automated screening,Bean et al. (2025),pool/R002_Bean_2025_Measuring-what-matters-Construct-validity.pdf,text,F1 score of 84%,84%
+C26,Table VI,20.8% of 144 safety datasets fully industry-authored,Röttger et al. (2025),pool/R048_Rottger_2025_SafetyPrompts-A-systematic-review-of-open.pdf,text,20.8;144,20.8%;144
+C27,Table VI,46.8% of releases highlight AIME 2025,Baack et al. (2026),pool/R001_Baack_2026_Unsteady-metrics-and-benchmarking-cultures.pdf,text,46.8;AIME 2025,46.8%
+C28,Table VI,"HLE chemistry/biology answers: 29 ± 3.7% conflict (FutureHouse, quoted by Baack)",Baack et al. (2026),pool/R001_Baack_2026_Unsteady-metrics-and-benchmarking-cultures.pdf,text,29 ± 3.7%;FutureHouse,29 ± 3.7%;FutureHouse
+C29,Table VI,Private test sets have limited impact on saturation,Akhtar et al. (2026),pool/R003_Akhtar_2026_When-AI-benchmarks-plateau.pdf,text,"private test sets or closed-ended formats, have limited impact on saturation",limited impact
+C30,Table VI; Table VII,"GSM1k: 1,205 problems; up to 8% drop; r² = 0.36",Zhang et al. (2024),new/N006_Zhang_2024_A-careful-examination-of-large-language.pdf,text,1205;8%;0.36,"1,205;8%;0.36"
+C31,Table VI,Prompt format explains 27% of GSM8K variance; temperature under 1%,Psychias et al. (2026),pool/R033_Psychias_2026_LLM-evaluation-discrepancies-and.pdf,text,prompt format alone explained 27% of score variance;temperature accounted for less than 1%,27%;under 1%
+C32,Table VI,"About $40,000 for 21,730 rollouts",Kapoor et al. (2026),pool/R021_Kapoor_2026_Holistic-Agent-Leaderboard-The-missing-infrastructure.pdf,text,"40,000;21,730","40,000;21,730"
+C33,Evidence base,12-paper pilot audit of agentic setup reporting,Naser Moghadasi (2026),pool/R036_Moghadasi_2026_What-twelve-LLM-agent-benchmark-papers.pdf,text,twelve,12-paper
+C34,Table VII,FrontierMath released 7 November 2024,Glazer et al. (2024),new/N005_Glazer_2024_FrontierMath-A-benchmark-for-evaluating-advanced.pdf,text,FrontierMath,7 November 2024
+C35,Table VII,OpenAI commissioned the 300 core problems; 50-problem holdout,Besiroglu and Sevilla (2025),grey/G004_EpochAI_2025_openai-and-frontiermath.html,text,300;50-problem set,300 core problems;50-problem holdout
+C36,Table VII,Epoch run of the released o3: about 10% on the 290-problem private set,Epoch AI (2025b),grey/G005_EpochAI_2025_benchmark-data-snapshot-20250510.zip,epoch_zip,,about 10%;290-problem
+C37,Table VII,o3 presented at 25.2% on 20 December 2024 (livestream; secondary reports only),Besiroglu and Sevilla (2025),,none,25.2,25.2%
+C38,Table VII,Elo 1417 for an experimental chat version of Maverick,Meta AI (2025),grey/G002_Meta_2025_llama-4-herd.html,text,1417;experimental chat version,1417;experimental chat version
+C39,Table VII,"LMArena: policy statement; more than 2,000 battles",LMArena (2025),grey/G003_LMArena_2025_llama4-statement-threadreader.html,text,"did not match what we expect from model providers;2,000","did not match what we expect from model providers;2,000"
+C40,Table VII,"SWE-bench Verified: 93 developers; 1,699 tasks; 68.3% filtered; 500 kept",OpenAI (2024),grey/G001_OpenAI_2024_introducing-swe-bench-verified.html,text,"93;1,699;68.3;500","93;1,699;68.3%;500"
+C41,Table VII,Audit: 59.4% of 138 problems with issues,OpenAI (2026b),grey/R014_OpenAI_2026_why-swe-bench-verified-no-longer.html,text,59.4;138,59.4%;138
+C42,Table VII,About 30% of SWE-bench Pro tasks broken,OpenAI (2026a),grey/R078_OpenAI_2026_separating-signal-from-noise.html,text,30%;SWE-bench Pro,30%
+C43,Table VII,Epoch rated SWE-bench Verified Flawed,Epoch AI (2026b),grey/R056_EpochAI_2026_swe-bench-verified-review.html,text,Flawed,Flawed
+C44,Table VII,Open LLM Leaderboard v2 benchmarks,Fourrier et al. (2024),grey/G006_HuggingFace_2024_open-llm-leaderboard-v2-blog-content.html,text,MMLU-Pro;GPQA;MuSR;IFEval;BBH,"MMLU-Pro, GPQA, MuSR, MATH Level 5, IFEval and BBH"
+C45,Table VII,"Retired after more than 13,000 models; slowly becoming obsolete",Fourrier (2025),grey/G007_HuggingFace_2025_open-llm-leaderboard-retirement.html,text,13K;slowly becoming obsolete,"13,000;slowly becoming obsolete"
+C46,Methodology,Joint UK/US pre-deployment evaluations from November 2024,UK AI Safety Institute and US AI Safety Institute (2024a),grey/G013_NIST-USAISI_2024_claude-3-5-sonnet-preDeployment.html,text,pre-deployment,pre-deployment
+C47,Methodology,Papers with Code redirected to Trending Papers,Papers with Code (2025),grey/G008_HuggingFace_2025_trending-papers-pwc-successor.html,text,Trending Papers,Trending Papers
+C48,Analysis plan,Self-reported GPQA Diamond scores close to Epoch runs,Epoch AI (2025a),grey/R019_EpochAI_2025_self-reported-gpqa.html,text,GPQA Diamond,GPQA Diamond
+C49,Methodology,Scale received a large investment from Meta in June 2025,TechCrunch (2025),,none,Meta,June 2025

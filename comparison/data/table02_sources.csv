@@ -1,0 +1,11 @@
+﻿Source,Coverage,Role
+"arXiv (cs.CL, cs.AI, cs.LG, cs.SE)","Preprints, 2020–2026",Benchmark corpus; most industry benchmarks appear only here
+OpenReview,"ICLR, NeurIPS (incl. Datasets & Benchmarks and Evaluations & Datasets tracks), COLM, TMLR",Benchmark corpus; review status
+ACL Anthology,"ACL, EMNLP, NAACL, EACL, COLING, TACL, Findings",Benchmark corpus
+"IEEE Xplore, ACM Digital Library, Scopus",Journals and conferences,Benchmark corpus; domain benchmarks; deduplication and affiliation cross-check (Scopus)
+"Semantic Scholar, Google Scholar",Citation graph,Backward and forward citation chasing
+"Technical reports, model and system cards, release blogs","Panel builders, 2023–2026","Release corpus: which benchmarks are reported, with which scores and setups"
+"Epoch AI Benchmarking Hub, HELM, HAL, Artificial Analysis, Scale SEAL, LiveBench, Vals AI; Open LLM Leaderboard (archived)",Third-party runs under their own harness; SEAL and Vals AI use private test sets; LiveBench refreshes or withholds scored questions,Independent scores (RQ4c); saturation (RQ3)
+UK AI Security Institute and US CAISI (formerly the AI Safety Institutes),"Joint pre-deployment evaluations of frontier models, from November 2024",Independent scores (RQ4c) where benchmark and version match
+Benchmarking-Cultures-25 (CC-BY-4.0),"231 benchmarks, 139 releases, 2025",Seed set; validation of release coding
+OpenAlex with ROR identifiers,Author affiliations,"Affiliation country and sector (Priem et al., 2022)"

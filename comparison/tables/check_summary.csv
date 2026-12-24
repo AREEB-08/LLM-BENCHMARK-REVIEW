@@ -1,0 +1,25 @@
+﻿section,check,status,detail
+A. Prior reviews,No prior study covers more than 5.5 of the 10 dimensions,PASS,best = 5.5 (Baack et al. (2026))
+A. Prior reviews,This review covers all 10 dimensions,FAIL,
+B. Claims vs sources,Every claim with a local source is found in it,PASS,"45 verified, 0 to check by hand"
+B. Claims vs sources,Claims without a local primary copy,WARN,"C12 Tiwari et al. (2026), C37 Besiroglu and Sevilla (2025), C49 TechCrunch (2025)"
+B. Claims vs sources,C36 Epoch o3 FrontierMath (April 2025) is about 10% on the 290-problem set,PASS,"o3-2025-04-16_high: 10.3%, o3-2025-04-16_medium: 10.0%, o3-2025-04-16_low: 10.3%"
+D. Figures,Fig. 4 release months match arXiv identifiers,PASS,10 nodes checked
+D. Figures,Fig. 4 every edge joins two plotted benchmarks,PASS,
+D. Figures,Fig. 4 event dates match Table VII,PASS,
+E. Manuscript,E1 Tables I–XI match the data files cell by cell,FAIL,"Table I: row 12, col 1: paper '40 reports' vs data '64 reports'; Table II: 12 rows in paper vs 11 in data; row 4, col 0: paper 'IEEE Xplore, ACM Digital Library' vs data 'IEEE Xplore, ACM Digital Library, Scopus'; row 4, col 2: paper 'Benchmark corpus; domain benchmarks' vs data 'Benchmark corpus; domain benchmarks; deduplication'; row 5, col 0: paper 'Scopus' vs data 'Semantic Scholar, Google Scholar'; Table III: 11 rows in paper vs 6 in data; row 0: 2 cells vs 4; row 1: 2 cells vs 4; row 2: 2 cells vs 4; Table IV: row 1, col 0: paper 'Affiliation country, headquarters country' vs data 'Affiliation and headquarters country'; row 1, col 1: paper 'ISO 3166-1 codes per author' vs data 'ISO 3166-1 code per author'; row 2, col 0: paper 'Region and income group' vs data 'Region, income group'; row 4, col 0: paper 'Funding and conflict of interest' vs data 'Funding, conflict of interest'; Table V: row 0, col 5: paper 'Preregistered hypothesis' vs data 'Hypothesis'; row 1, col 2: paper 'Shares by capability, task format, scoring method,' vs data 'Shares of the Table IV design fields by release ye'; row 1, col 3: paper 'Proportions with Wilson intervals; multinomial log' vs data 'Wilson intervals; multinomial logistic trend'; row 1, col 4: paper 'Change per year in the share scored by an LLM judg' vs data 'Yearly change in LLM-judged and contamination-defe'; Table VI: row 0: 5 cells vs 6; row 1: 5 cells vs 6; row 2: 5 cells vs 6; row 3: 5 cells vs 6; Table VII: 3 rows in paper vs 6 in data; row 0: 6 cells vs 3; row 1: 6 cells vs 3; row 2: 6 cells vs 3; Table VIII: 16 rows in paper vs 3 in data; row 0: 9 cells vs 6; row 1: 9 cells vs 6; row 2: 9 cells vs 6; Table IX: 10 rows in paper vs 13 in data; row 0: 6 cells vs 5; row 1: 6 cells vs 5; row 2: 6 cells vs 5; Table X: 13 rows in paper vs 9 in data; row 0, col 1: paper 'Estimate' vs data 'If the hypothesis holds'; row 0, col 2: paper 'Value [95% CI]' vs data 'If the result is null'; row 0, col 3: paper 'n' vs data 'Who acts'; Table XI: 9 rows in paper vs 14 in data; row 0: 4 cells vs 3; row 1: 4 cells vs 3; row 2: 4 cells vs 3"
+E. Manuscript,E1 No table in the manuscript without a data file,FAIL,XII
+E. Manuscript,E2 Figures 1–4 match the notebook's figures,FAIL,Fig. 1: not found in manuscript; Fig. 2: not found in manuscript; Fig. 3: not found in manuscript; Fig. 4: not found in manuscript
+E. Manuscript,"E3 Table captions run I, II, III … in order",PASS,I II III IV V VI VII VIII IX X XI XII
+E. Manuscript,"E3 Figure captions run 1, 2, 3 … in order",PASS,
+E. Manuscript,E3 Every cross-reference points to an existing table or figure,PASS,
+E. Manuscript,E3 Every table and figure is referred to in the text,FAIL,"Table III, Table VII, Table VIII, Table IX, Table X"
+E. Manuscript,E4 Every reference is cited in the text,FAIL,"Baack and Buschek (2026); Cebrian and Kito (2025); Cohen, J (1960); Epoch AI (2025a); Fourrier, C (2025); İbrahimoğlu and Demirezen (2026); Krippendorff, K (2004); Miller, E (2024); Naser Moghadasi, M (2026); Priem and Piwowar (2022); Schulz and Altman (2010); Türkoğlu, B (2026)"
+E. Manuscript,E4 Every citation matches a reference,FAIL,Agarwal and Jain (2026); Baack et al. (2026); Benjamini and Hochberg (1995); Besiroglu and Sevilla (2025); Cebrian et al. (2025); Cohen (1960); Fourrier (2025); Kitchenham and Charters (2007); Krippendorff (2004); LLM Cebrian et al. (2025); Miller (2024); Naser Moghadasi (2026); Priem et al. (2022); Schulz et al. (2010); Türkoğlu (2026); İbrahimoğlu et al. (2026)
+E. Manuscript,E4 Reference list is in alphabetical order,PASS,
+E. Manuscript,E4 Every reference could be parsed,PASS,
+E. Manuscript,E5 Every registered claim appears in the manuscript,FAIL,C02; C21; C28; C29; C40
+E. Manuscript,E6 Text before the references fits in 15 pages,FAIL,28 pages before references; 35 in total
+E. Manuscript,E7 No citation was lost in the shortening,PASS,
+E. Manuscript,E7 Numbers removed since the previous version,INFO,0 (see table)
+E. Manuscript,E8 Placeholders [TBD] left to fill,INFO,209 in total

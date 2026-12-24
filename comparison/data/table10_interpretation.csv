@@ -1,0 +1,9 @@
+﻿RQ,If the hypothesis holds,If the result is null,Who acts
+0,"LLM-judged, live and agentic benchmarks form a growing share; standards must cover judge models, refresh schedules and scaffolds",The mix is stable; existing checklists cover most new benchmarks,Benchmark creators; venues
+1,Benchmark creation is more concentrated than AI research itself,Concentration mirrors research output,Funders; regional research councils
+2,Builders prefer benchmarks from their own region; rankings partly reflect where tests come from,"Adoption follows popularity and quality, not origin",Model builders; leaderboard operators
+3,Some design choices measurably extend benchmark life,Model progress alone drives saturation; refresh schedules should be fixed in advance,Benchmark creators
+4a,Builders drop benchmarks after falling behind (outcome reporting bias),Omissions are explained by saturation and age,Venues; regulators that rely on reported scores
+4b,Self-built and sponsored benchmarks are over-reported,They are reported at the same rate as others,Builders; journal and conference editors
+4c,Self-reported scores exceed independent ones,Self-reports agree once the setup is matched,Evaluation hubs; procurement teams
+5,"Most agentic results omit cost or attempts, so they cannot be compared",Agentic reporting already meets a usable standard,Agent benchmark creators; builders

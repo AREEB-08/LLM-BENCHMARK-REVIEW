@@ -1,0 +1,9 @@
+﻿RQ,Unit,Outcome,Model,Key estimate,Hypothesis
+0,Benchmark,Shares of the Table IV design fields by release year,Wilson intervals; multinomial logistic trend,Yearly change in LLM-judged and contamination-defended shares,None (descriptive)
+1,Benchmark,"Region, country and sector shares by year","Gini, top-3 share; negative binomial trend",Benchmark activity index,Creation is more concentrated than AI publishing
+2,Benchmark × builder × year,Builder reports the benchmark (0/1),"Mixed-effects logistic regression, Eq. (1)",Same-region odds ratio,Odds ratio > 1
+3,Benchmark,"Time to first adoption, saturation and retirement",Kaplan–Meier; Cox; competing risks,Hazard ratios by region and design,Expert-curated benchmarks saturate more slowly
+4a,Builder × benchmark × release,Benchmark omitted in the next release,Discrete-time hazard model,Odds ratio for falling behind,Falling behind raises the odds of omission
+4b,Benchmark × builder,Builder reports its own or a sponsored benchmark,"Mixed-effects logistic regression, Eq. (1)",Self-built odds ratio,Odds ratio > 1
+4c,Model × benchmark,Self-reported minus independent score,Bland–Altman; random-effects meta-analysis,Mean gap with 95% limits,Two-sided: gap differs from 0
+5,Agentic result,Reporting completeness; checklist score,Wilson intervals; logistic regression,Share reporting cost and attempts,Fewer than half report cost

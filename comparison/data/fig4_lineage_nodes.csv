@@ -1,0 +1,13 @@
+﻿lane,benchmark,month,arxiv_id,source
+Knowledge,MMLU,2020-09,2009.03300,Hendrycks et al. (2021a)
+Knowledge,GPQA,2023-11,2311.12022,Rein et al. (2024)
+Knowledge,MMLU-Pro,2024-06,2406.01574,Wang et al. (2024)
+Knowledge,Humanity’s Last Exam,2025-01,2501.14249,Phan et al. (2025)
+Mathematics,MATH,2021-03,2103.03874,Hendrycks et al. (2021b)
+Mathematics,GSM8K,2021-10,2110.14168,Cobbe et al. (2021)
+Mathematics,AIME 2024,2024-02,,competition set
+Mathematics,FrontierMath,2024-11,2411.04872,Glazer et al. (2024)
+Coding,HumanEval,2021-07,2107.03374,Chen et al. (2021)
+Coding,SWE-bench,2023-10,2310.06770,Jimenez et al. (2024)
+Coding,SWE-bench Verified,2024-08,,OpenAI (2024)
+Coding,SWE-bench Pro,2025-09,2509.16941,Deng et al. (2025)

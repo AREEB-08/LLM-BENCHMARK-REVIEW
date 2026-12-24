@@ -1,0 +1,12 @@
+﻿box,label,count
+identified_db,Databases,[TBD]
+identified_grey,Grey literature and citation chasing,[TBD]
+duplicates,Duplicates removed,[TBD]
+screened,Records screened (title and abstract),[TBD]
+excluded_screen,Excluded at screening,[TBD]
+fulltext,Full texts assessed,[TBD]
+excluded_fulltext,"Excluded at full text (EC-1 to EC-5, each)",[TBD]
+not_retrieved,Not retrieved,[TBD]
+included_benchmarks,Benchmarks,[TBD]
+included_releases,Release documents,[TBD]
+included_scores,Score records,[TBD]

@@ -1,0 +1,9 @@
+﻿lane,parent,child,status,basis
+Knowledge,MMLU,MMLU-Pro,declared,"MMLU-Pro states that it extends MMLU (Wang et al., 2024)"
+Knowledge,GPQA,Humanity’s Last Exam,candidate,adoption order; to be coded
+Mathematics,GSM8K,MATH,candidate,"adoption order, not creation order; to be coded"
+Mathematics,MATH,AIME 2024,candidate,adoption order; to be coded
+Mathematics,AIME 2024,FrontierMath,candidate,adoption order; to be coded
+Coding,HumanEval,SWE-bench,candidate,adoption order; to be coded
+Coding,SWE-bench,SWE-bench Verified,declared,"screened subset of SWE-bench (OpenAI, 2024)"
+Coding,SWE-bench Verified,SWE-bench Pro,candidate,"recommended by OpenAI in February 2026, advice retracted July 2026"

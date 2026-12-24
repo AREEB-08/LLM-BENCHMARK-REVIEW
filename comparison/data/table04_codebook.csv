@@ -1,0 +1,22 @@
+﻿Field,Values,Source,RQ
+Affiliation and headquarters country,ISO 3166-1 code per author,"OpenAlex, ROR, manual","1, 2"
+"Region, income group",UN M49 region; World Bank group,Derived,1–3
+Sector,"Academia, industry, government, non-profit, independent","OpenAlex type, manual","1, 2, 4"
+"Funding, conflict of interest","None stated, public, industry, lab-sponsored, vendor-built",Acknowledgements,4
+Capability,"8 meta-categories, 22 categories, plus agentic",Baack et al. (2026),0–2
+Task format,Multiple choice; short answer (exact match); open-ended generation; code execution; interactive environment; human preference,"Paper, repository","0, 3"
+Scoring method,Rule-based or exact match; unit tests; LLM judge (model and version recorded); human rating; pairwise preference,"Paper, evaluation code","0, 2"
+Language,"ISO 639-3 list; native, human- or machine-translated","Paper, data card",0–2
+Construction,"Expert-curated, crowdsourced, exam-derived, LLM-generated, mixed",Paper,"0, 2, 3"
+Static or live,Static; live (items refreshed on a stated schedule); dynamically generated,"Paper, repository","0, 3"
+Size,"Scored items in the reported version, public and private splits; sets each score’s sampling standard error","Paper, data card","0, 4"
+"Licence, openness","SPDX licence; public, private or gated test set",Repository,"0, 2, 3"
+Contamination defences,Canary string; private split; periodic refresh; dynamic generation; contamination audit; none,Paper,"0, 3"
+Lineage,"Parent benchmark (successor_of); variant, declared or revealed successor","Paper, release corpus",3
+Quality,BetterBench criteria; construct-validity items,Reuel et al. (2024); Bean et al. (2025),2
+Agentic quality,"Task validity, outcome validity, reporting",Zhu et al. (2025),5
+Highlight,"Builder, model, release date, document type, assigned competency",Release corpus,2–4
+Score setup,"Metric, shots, chain-of-thought or thinking mode, pass@k, tools, subset or version, harness, runs",Release corpus,4
+Score provenance,"Self-run, copied from another report, third-party",Release corpus,4
+Independent score,"Matched value, setup and source",Sources in Table II,"3, 4"
+Agentic reporting,"Scaffold and version, attempts, cost, time limit, environment version, failure breakdown",Release corpus,5

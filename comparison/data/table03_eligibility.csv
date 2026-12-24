@@ -1,0 +1,6 @@
+﻿Code,Inclusion criterion,Code ,Exclusion criterion
+IC-1,"Introduces a new benchmark, or a revised version with new items or protocol",EC-1,Uses existing benchmarks without new data or protocol
+IC-2,Evaluates at least one LLM or LLM-based single agent,EC-2,Training dataset with no evaluation split
+IC-3,First released 1 January 2020 to 31 December 2026,EC-3,Benchmark of multi-agent systems
+IC-4,Full text or official documentation public in English,EC-4,Duplicate or superseded version (first release date kept)
+IC-5,"Items, metric and scoring described well enough to identify what is measured",EC-5,"Survey, position paper or opinion piece (citation chasing only)"

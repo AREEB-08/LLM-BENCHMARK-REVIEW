@@ -1,0 +1,13 @@
+﻿RQ,Estimate,Value [95% CI],n
+0,Change per year in the share of new benchmarks scored by an LLM judge (percentage points),[TBD],[TBD]
+0,Change per year in the share with a contamination defence (percentage points),[TBD],[TBD]
+1,Top-three-country share; Gini coefficient (fractional counting),[TBD],[TBD]
+1,"Benchmark activity index, highest and lowest UN M49 region",[TBD],[TBD]
+2,"Odds ratio, same-region benchmark",[TBD],[TBD]
+2,Odds ratio per standard deviation of quality score,[TBD],[TBD]
+3,Median months from release to first adoption; to saturation; to retirement,[TBD],[TBD]
+3,Share of retirements followed by a successor within 12 months (exploratory),[TBD],[TBD]
+4a,Odds ratio of omission after falling behind,[TBD],[TBD]
+4b,"Odds ratio, self-built benchmark",[TBD],[TBD]
+4c,"Mean gap, self-reported minus independent (points)",[TBD],[TBD]
+5,Share of agentic results that report cost; number of attempts,[TBD],[TBD]
