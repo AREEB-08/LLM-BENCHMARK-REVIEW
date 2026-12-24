@@ -1,4 +1,4 @@
-# Results for Sections VII-VIII
+# Results for Section VII and Supplementary S4
 
 > **SYNTHETIC DATA - NOT RESULTS.** These numbers only test the code.
 
@@ -6,7 +6,7 @@ Data: synthetic_data; observation window ends 2026-12-31.
 
 ## PRISMA flow and reliability
 
-Figure 2 counts:
+Fig. 3 (PRISMA) counts:
 | stage | n |
 |---|---|
 | Records identified | 2400 |
@@ -39,7 +39,7 @@ Full-text exclusion reasons:
 
 - Screening agreement (title/abstract): Cohen's kappa = 0.76 on 1798 double-screened records.
 - Screening agreement (full text): Cohen's kappa = 0.81 on 282 double-screened records.
-Coding reliability by field (Section IV-D):
+Coding reliability by field (Section IV):
 | field | n_items | pct_agreement | cohen_kappa | kripp_alpha |
 |---|---|---|---|---|
 | construction | 60 | 1.0 | 1.0 | 1.0 |
@@ -51,7 +51,7 @@ Coding reliability by field (Section IV-D):
 ## RQ1 - Geography and sector of benchmark builders
 
 Benchmarks coded: 220; author-affiliation rows: 1120; countries: 16.
-Table VIII (fractional counting, M49 regions):
+Table S4b (fractional counting, M49 regions):
 | m49_region | m49_subregion | fractional_count | share_pct |
 |---|---|---|---|
 | Americas | Northern America | 92.271 | 41.942 |
@@ -111,7 +111,7 @@ Same, for the candidate pool (what builders could have reported, %):
 | Asia | 4.5 | 44.7 | 39.0 | 11.8 |
 | Europe | 6.2 | 40.2 | 40.0 | 13.6 |
 
-Table IX - key estimates (odds ratios):
+Table S4c - key estimates (odds ratios):
 | model | term | odds_ratio | ci_low | ci_high | p_value |
 |---|---|---|---|---|---|
 | RQ2/RQ4b GEE (builder clusters) | same_region | 2.088 | 1.677 | 2.599 | 0.0 |

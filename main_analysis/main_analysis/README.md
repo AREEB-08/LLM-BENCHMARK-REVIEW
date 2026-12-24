@@ -1,8 +1,13 @@
 # Main analysis for "Who Builds the Yardstick?"
 
-This folder turns your team's coded literature data into every table, figure and number for
-Sections VII–VIII of the paper (RQ1–RQ5), plus the PRISMA counts and inter-coder reliability.
-It needs no GPU and runs no models: a laptop finishes in under a minute.
+This folder turns your team's coded literature data into the tables, figures and numbers for
+RQ1–RQ5 (Section VII and the result shells in Supplementary S4), plus the PRISMA counts and inter-coder
+reliability. It needs no GPU and runs no models: a laptop finishes in under a minute.
+
+**Not covered yet** (planned in the paper, Table V, but not coded here): the RQ0 landscape trends (Table S4a and
+the RQ0 rows of Table S4c), the RQ3 succession network, the regional activity index and the top-three-country
+share (the code reports the top-five share), and the pilot script `pilot_home_bias.py` described in
+Supplementary S3. The coding templates also lack the RQ0 design fields listed in Table IV.
 
 ## Files
 
@@ -18,7 +23,7 @@ It needs no GPU and runs no models: a laptop finishes in under a minute.
 ## Quick start
 
 ```bash
-pip install pandas numpy scipy statsmodels lifelines matplotlib
+pip install "pandas<3" numpy scipy statsmodels lifelines matplotlib   # statsmodels 0.14 fails to import with pandas 3
 cp -r templates coded_data              # then fill coded_data/*.csv
 python main_analysis.py --data-dir coded_data --out results
 # open results/RESULTS.md: each section matches a part of Section VII
@@ -56,14 +61,17 @@ Scores are in points on the benchmark's own scale (0–100 for accuracy). Dates 
 
 | Paper item | Output |
 |---|---|
-| Figure 2 (PRISMA) | `tables/prisma_counts.csv`, exclusion reasons, kappa lines in `RESULTS.md` |
-| Section IV-D reliability | `tables/coding_reliability.csv` (Cohen's κ and Krippendorff's α per field) |
-| RQ1, Table VIII | `rq1_regions_table_VIII.csv`, `rq1_countries.csv`, `rq1_income_groups.csv`, `rq1_sectors.csv`, `rq1_concentration.csv` (HHI, top-5 share, Gini), `fig_rq1_geography.png` |
-| RQ2 + RQ4b, Table IX | `rq2_rq4b_models_table_IX.csv` (GEE with builder-clustered robust SEs; mixed logit with random intercepts for builder and benchmark), permutation test line, `fig_rq2_who_uses_whose_yardstick.png` |
+| Fig. 3 (PRISMA) | `tables/prisma_counts.csv`, exclusion reasons, kappa lines in `RESULTS.md` |
+| Section IV, reliability | `tables/coding_reliability.csv` (Cohen's κ and Krippendorff's α per field) |
+| RQ1, Table S4b and RQ1 rows of Table S4c | `rq1_regions_table_VIII.csv`, `rq1_countries.csv`, `rq1_income_groups.csv`, `rq1_sectors.csv`, `rq1_concentration.csv` (HHI, top-5 share, Gini), `fig_rq1_geography.png` |
+| RQ2 + RQ4b, rows of Table S4c | `rq2_rq4b_models_table_IX.csv` (GEE with builder-clustered robust SEs; mixed logit with random intercepts for builder and benchmark), permutation test line, `fig_rq2_who_uses_whose_yardstick.png` |
 | RQ3 | `rq3_benchmark_lifetimes.csv`, Kaplan–Meier, log-rank, Cox (`rq3_cox.csv`), Aalen–Johansen competing risks, `fig_rq3_*.png` |
 | RQ4a | `rq4a_hazard_panel.csv`, `rq4a_model.csv` (discrete-time hazard of dropping a benchmark after being behind) |
 | RQ4c | `rq4c_matched_pairs.csv`, Bland–Altman, DerSimonian–Laird pooled difference, `fig_rq4c_bland_altman.png` |
 | RQ5 | `rq5_reporting_completeness.csv` (Wilson 95% CIs), `rq5_all_four_by_region.csv`, `rq5_abc_scores.csv` |
+
+Two file names keep the table numbers of an earlier draft (`..._table_VIII.csv`, `..._table_IX.csv`); the labels inside
+`RESULTS.md` use the current numbering.
 
 ## Decisions you must make before the real run
 

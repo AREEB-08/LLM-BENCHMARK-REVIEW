@@ -1,0 +1,9 @@
+# Word and Excel lock files created while a document is open
+~$*
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Local analysis outputs (the synthetic test results are kept)
+main_analysis/main_analysis/results/
+main_analysis/main_analysis/coded_data/

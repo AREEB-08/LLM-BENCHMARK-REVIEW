@@ -5,7 +5,7 @@ Main analysis for the systematic review
 reporting of LLM and agent benchmarks (2020-2026)".
 
 It reads the CSV files your team codes (see templates/ and README.md) and
-produces every table, figure and number that Sections VII-VIII of the paper
+produces every table, figure and number that Section VII and Supplementary S4 of the paper
 need, for RQ1-RQ5, plus PRISMA counts and inter-coder reliability.
 
     python main_analysis.py --data-dir coded_data --out results
@@ -107,7 +107,7 @@ class Report:
 
     def save(self):
         with open(os.path.join(self.out, "RESULTS.md"), "w") as f:
-            f.write("# Results for Sections VII-VIII\n\n" + "\n".join(self.lines) + "\n")
+            f.write("# Results for Section VII and Supplementary S4\n\n" + "\n".join(self.lines) + "\n")
 
 
 def stamp(fig, synthetic):
@@ -327,7 +327,7 @@ def prisma_and_reliability(d, rep, out, syn):
         ], columns=["stage", "n"])
         save_csv(counts, out, "prisma_counts.csv", syn)
         save_csv(reasons, out, "prisma_fulltext_exclusion_reasons.csv", syn)
-        rep.p("Figure 2 counts:")
+        rep.p("Fig. 3 (PRISMA) counts:")
         rep.table(counts)
         rep.table(ident)
         rep.p("Full-text exclusion reasons:")
@@ -350,7 +350,7 @@ def prisma_and_reliability(d, rep, out, syn):
                          cohen_kappa(g["coder1"], g["coder2"]), kripp_alpha_nominal(g["coder1"], g["coder2"])])
         rel = pd.DataFrame(rows, columns=["field", "n_items", "pct_agreement", "cohen_kappa", "kripp_alpha"])
         save_csv(rel, out, "coding_reliability.csv", syn)
-        rep.p("Coding reliability by field (Section IV-D):")
+        rep.p("Coding reliability by field (Section IV):")
         rep.table(rel)
     else:
         rep.p("_coding_reliability.csv not supplied: reliability skipped._")
@@ -419,7 +419,7 @@ def rq1(d, rep, out, syn):
     yr_share = 100 * yr.div(yr.sum(axis=1), axis=0)
     save_csv(yr_share.reset_index(), out, "rq1_region_share_by_year.csv", syn)
 
-    rep.p("Table VIII (fractional counting, M49 regions):")
+    rep.p("Table S4b (fractional counting, M49 regions):")
     rep.table(reg)
     rep.p("Top 10 countries:")
     rep.table(ct.head(10)[["country", "full_count", "fractional_count", "fractional_share_pct"]])
@@ -542,7 +542,7 @@ def rq2_rq4b(d, rep, out, syn, n_perm, static_pool=False):
     res3 = gee_logit(rs, form.replace("same_region", "same_subregion"), "builder_id", "RQ2 robustness: same M49 sub-region")
     allres = pd.concat([res, res2, res3])
 
-    # random intercepts for builder and benchmark (variational Bayes), as in Section V-B
+    # random intercepts for builder and benchmark (variational Bayes), as in Section V
     try:
         from statsmodels.genmod.bayes_mixed_glm import BinomialBayesMixedGLM
         vc = {"builder": "0 + C(builder_id)", "benchmark": "0 + C(benchmark_id)"}
@@ -558,7 +558,7 @@ def rq2_rq4b(d, rep, out, syn, n_perm, static_pool=False):
     save_csv(allres, out, "rq2_rq4b_models_table_IX.csv", syn)
 
     key = allres[allres["term"].isin(["same_region", "same_country", "same_subregion", "self_built"])]
-    rep.p("Table IX - key estimates (odds ratios):")
+    rep.p("Table S4c - key estimates (odds ratios):")
     rep.table(key)
 
     obs, p = permutation_home_bias(rs, n_perm)

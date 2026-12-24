@@ -1,14 +1,14 @@
 ﻿Type,Threat,Mitigation
-Construct,Saturation and retirement depend on thresholds,Akhtar et al. (2026) definition as primary; two alternative thresholds
-Construct,Quality scores validated on small samples may not transfer,Each criterion reported separately; agreement per criterion
-Construct,Task format and scoring are ambiguous for mixed benchmarks,Primary and secondary labels; agreement per field
-Internal,"Home bias confounded by language, topic or popularity",Benchmark random intercepts; category and language controls
-Internal,Falling behind confounded by saturation,Saturation and age as covariates; restriction to unsaturated benchmarks
-Internal,Coding error in affiliations and setups,Double coding; κ and α per field; registry-based matching
+Construct,Saturation and retirement depend on thresholds,Akhtar et al. (2026) definition plus two alternatives
+Construct,Quality scores from small samples may not transfer,"Criteria reported separately, with agreement for each"
+Construct,Format and scoring ambiguous for mixed benchmarks,Primary and secondary labels; agreement per field
+Internal,"Home bias confounded by language, topic or popularity",Random intercepts; category and language controls
+Internal,Falling behind confounded by saturation,Saturation and age as covariates; unsaturated subset
+Internal,Coding error in affiliations and setups,Double coding; κ and α per field; registry matching
 Internal,Revealed succession mixes replacement with marketing,"Declared and revealed reported separately; a revealed link needs two builders, the same category and release"
 External,Panel builders may not represent all builders,Region-stratified panel; results with and without the three largest builders
 External,Grey literature changes or disappears,Archived snapshots with retrieval dates
 External,"Independent sources change or close (Papers with Code, July 2025; Open LLM Leaderboard, March 2025; HAL paused)",Archived snapshots; no dependence on a single source
-Conclusion,Many tests inflate false positives,One primary test per RQ; Benjamini–Hochberg within each RQ
-Conclusion,Independent scores cover popular models only,Gap analysis restricted to matched pairs and described as such
-Conclusion,Independent sources use different setups,Source as a moderator; private-set scores compared on rank order only
+Conclusion,Many tests inflate false positives,One primary test per RQ; Benjamini–Hochberg within RQ
+Conclusion,Independent scores cover popular models only,"Gap analysis limited to matched pairs, and said so"
+Conclusion,Independent sources use different setups,Source as moderator; private-set scores compared by rank

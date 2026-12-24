@@ -48,3 +48,5 @@ C46,Methodology,Joint UK/US pre-deployment evaluations from November 2024,UK AI 
 C47,Methodology,Papers with Code redirected to Trending Papers,Papers with Code (2025),grey/G008_HuggingFace_2025_trending-papers-pwc-successor.html,text,Trending Papers,Trending Papers
 C48,Analysis plan,Self-reported GPQA Diamond scores close to Epoch runs,Epoch AI (2025a),grey/R019_EpochAI_2025_self-reported-gpqa.html,text,GPQA Diamond,GPQA Diamond
 C49,Methodology,Scale received a large investment from Meta in June 2025,TechCrunch (2025),,none,Meta,June 2025
+C50,Related work,Software-engineering review of 291 benchmarks,Hu et al. (2025),pool/R047_Hu_2025_Assessing-and-advancing-benchmarks-for-evaluating.pdf,text,291,291 benchmarks
+C51,Related work,"Clinical review of 519 studies, 5% with real patient data",Bedi et al. (2025),pool/R070_Bedi_2025_Testing-and-evaluation-health-care-LLMs.pdf,text,519;5%,519;5%
