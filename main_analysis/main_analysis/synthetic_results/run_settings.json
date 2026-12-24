@@ -1,0 +1,17 @@
+{
+  "data_dir": "synthetic_data",
+  "out": "synthetic_results",
+  "rq": "all",
+  "perm": 2000,
+  "sat_rule": "either",
+  "sat_frac": 0.95,
+  "retire_days": 365,
+  "study_end": "2026-12-31",
+  "static_pool": false,
+  "SAT_FRAC": 0.95,
+  "RETIRE_DAYS": 365,
+  "ACTIVE_POOL_DAYS": 365,
+  "BEHIND_MARGIN": 1.0,
+  "DEFAULT_SE": 1.0,
+  "synthetic": true
+}

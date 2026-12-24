@@ -1,0 +1,15 @@
+builder_id,name,hq_country_iso3,sector,open_weights
+B_us1,Alpha AI,USA,industry,1
+B_us2,Beta Labs,USA,industry,0
+B_us3,Gamma Research,USA,industry,0
+B_us4,Delta Models,USA,industry,1
+B_us5,Epsilon,USA,industry,0
+B_cn1,Zeta AI,CHN,industry,0
+B_cn2,Eta Tech,CHN,industry,0
+B_cn3,Theta Labs,CHN,industry,0
+B_cn4,Iota,CHN,industry,1
+B_fr1,Kappa,FRA,industry,0
+B_gb1,Lambda,GBR,industry,1
+B_ae1,Mu Institute,ARE,industry,1
+B_in1,Nu Bharat,IND,industry,1
+B_kr1,Xi,KOR,industry,1

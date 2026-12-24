@@ -1,0 +1,78 @@
+iso3,country,m49_region,m49_subregion,wb_income
+USA,United States,Americas,Northern America,SYNTH-high
+CAN,Canada,Americas,Northern America,SYNTH-high
+MEX,Mexico,Americas,Latin America and the Caribbean,SYNTH-other
+BRA,Brazil,Americas,Latin America and the Caribbean,SYNTH-other
+ARG,Argentina,Americas,Latin America and the Caribbean,SYNTH-other
+CHL,Chile,Americas,Latin America and the Caribbean,SYNTH-other
+COL,Colombia,Americas,Latin America and the Caribbean,SYNTH-other
+PER,Peru,Americas,Latin America and the Caribbean,SYNTH-other
+GBR,United Kingdom,Europe,Northern Europe,SYNTH-high
+IRL,Ireland,Europe,Northern Europe,SYNTH-other
+SWE,Sweden,Europe,Northern Europe,SYNTH-high
+NOR,Norway,Europe,Northern Europe,SYNTH-other
+DNK,Denmark,Europe,Northern Europe,SYNTH-other
+FIN,Finland,Europe,Northern Europe,SYNTH-other
+EST,Estonia,Europe,Northern Europe,SYNTH-other
+DEU,Germany,Europe,Western Europe,SYNTH-high
+FRA,France,Europe,Western Europe,SYNTH-high
+NLD,Netherlands,Europe,Western Europe,SYNTH-high
+BEL,Belgium,Europe,Western Europe,SYNTH-other
+CHE,Switzerland,Europe,Western Europe,SYNTH-high
+AUT,Austria,Europe,Western Europe,SYNTH-other
+LUX,Luxembourg,Europe,Western Europe,SYNTH-other
+ITA,Italy,Europe,Southern Europe,SYNTH-other
+ESP,Spain,Europe,Southern Europe,SYNTH-other
+PRT,Portugal,Europe,Southern Europe,SYNTH-other
+GRC,Greece,Europe,Southern Europe,SYNTH-other
+SVN,Slovenia,Europe,Southern Europe,SYNTH-other
+HRV,Croatia,Europe,Southern Europe,SYNTH-other
+SRB,Serbia,Europe,Southern Europe,SYNTH-other
+POL,Poland,Europe,Eastern Europe,SYNTH-other
+CZE,Czechia,Europe,Eastern Europe,SYNTH-other
+HUN,Hungary,Europe,Eastern Europe,SYNTH-other
+ROU,Romania,Europe,Eastern Europe,SYNTH-other
+BGR,Bulgaria,Europe,Eastern Europe,SYNTH-other
+UKR,Ukraine,Europe,Eastern Europe,SYNTH-other
+RUS,Russian Federation,Europe,Eastern Europe,SYNTH-other
+CHN,China,Asia,Eastern Asia,SYNTH-other
+HKG,"China, Hong Kong SAR",Asia,Eastern Asia,SYNTH-other
+TWN,Taiwan (coded as Eastern Asia; not listed separately in M49),Asia,Eastern Asia,SYNTH-other
+JPN,Japan,Asia,Eastern Asia,SYNTH-high
+KOR,Republic of Korea,Asia,Eastern Asia,SYNTH-high
+SGP,Singapore,Asia,South-eastern Asia,SYNTH-high
+VNM,Viet Nam,Asia,South-eastern Asia,SYNTH-other
+IDN,Indonesia,Asia,South-eastern Asia,SYNTH-other
+MYS,Malaysia,Asia,South-eastern Asia,SYNTH-other
+THA,Thailand,Asia,South-eastern Asia,SYNTH-other
+PHL,Philippines,Asia,South-eastern Asia,SYNTH-other
+IND,India,Asia,Southern Asia,SYNTH-other
+PAK,Pakistan,Asia,Southern Asia,SYNTH-other
+BGD,Bangladesh,Asia,Southern Asia,SYNTH-other
+LKA,Sri Lanka,Asia,Southern Asia,SYNTH-other
+NPL,Nepal,Asia,Southern Asia,SYNTH-other
+IRN,Iran (Islamic Republic of),Asia,Southern Asia,SYNTH-other
+KAZ,Kazakhstan,Asia,Central Asia,SYNTH-other
+UZB,Uzbekistan,Asia,Central Asia,SYNTH-other
+ISR,Israel,Asia,Western Asia,SYNTH-high
+TUR,Türkiye,Asia,Western Asia,SYNTH-other
+SAU,Saudi Arabia,Asia,Western Asia,SYNTH-other
+ARE,United Arab Emirates,Asia,Western Asia,SYNTH-high
+QAT,Qatar,Asia,Western Asia,SYNTH-other
+JOR,Jordan,Asia,Western Asia,SYNTH-other
+EGY,Egypt,Africa,Northern Africa,SYNTH-other
+MAR,Morocco,Africa,Northern Africa,SYNTH-other
+TUN,Tunisia,Africa,Northern Africa,SYNTH-other
+DZA,Algeria,Africa,Northern Africa,SYNTH-other
+NGA,Nigeria,Africa,Sub-Saharan Africa,SYNTH-other
+GHA,Ghana,Africa,Sub-Saharan Africa,SYNTH-other
+SEN,Senegal,Africa,Sub-Saharan Africa,SYNTH-other
+KEN,Kenya,Africa,Sub-Saharan Africa,SYNTH-other
+ETH,Ethiopia,Africa,Sub-Saharan Africa,SYNTH-other
+RWA,Rwanda,Africa,Sub-Saharan Africa,SYNTH-other
+UGA,Uganda,Africa,Sub-Saharan Africa,SYNTH-other
+TZA,United Republic of Tanzania,Africa,Sub-Saharan Africa,SYNTH-other
+ZAF,South Africa,Africa,Sub-Saharan Africa,SYNTH-other
+CMR,Cameroon,Africa,Sub-Saharan Africa,SYNTH-other
+AUS,Australia,Oceania,Australia and New Zealand,SYNTH-high
+NZL,New Zealand,Oceania,Australia and New Zealand,SYNTH-other

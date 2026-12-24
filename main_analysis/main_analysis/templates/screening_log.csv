@@ -1,0 +1,2 @@
+record_id,source_db,title,duplicate,ta_r1,ta_r2,ta_final,ft_r1,ft_r2,ft_final,exclusion_code
+EXAMPLE-0001,arXiv,Title of record,0,include,include,include,include,exclude,include,

@@ -1,0 +1,2 @@
+release_id,benchmark_id,self_score,self_se,metric,highlighted,scaffold_reported,attempts_reported,cost_reported,ci_reported
+EXAMPLE-R001,EXAMPLE-B001,74.9,,% resolved,1,1,0,0,0

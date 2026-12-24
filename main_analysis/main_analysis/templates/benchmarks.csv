@@ -1,0 +1,2 @@
+benchmark_id,name,release_date,source_type,venue,domain,is_agentic,language_scope,construction,expert_curated,public_test_set,lead_org,lead_org_sector,lead_country_iso3,hq_country_iso3,sponsor_builder_id,funding_disclosed,coi_declared,score_ceiling,saturation_date,retired_date,url
+EXAMPLE-B001,SWE-bench,2023-10-10,peer_reviewed,ICLR 2024,coding,1,english,native,1,1,Princeton University,academia,USA,USA,,1,0,100,,,https://arxiv.org/abs/2310.06770
